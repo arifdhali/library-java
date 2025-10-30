@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Book Library</string>
+    <string name="save_book">Save Book</string>
+    <string name="submitting">Submitting...</string>
+</resources>
